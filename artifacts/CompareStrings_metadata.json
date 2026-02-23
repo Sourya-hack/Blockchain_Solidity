@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/q3.sol": "CompareStrings"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/q3.sol": {
+			"keccak256": "0xa98cd17b74420214cf7ca3b92be13487da69edc9b09c26eb2c1695026f110fee",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://9cd963ab214d3e342ab7ce953e0ec0b6389795a5065dbb5d03996b6d9bd960e6",
+				"dweb:/ipfs/QmSN8taHMVGbHdwCsVzc9E4ocj2BSnNvb6zVJTn1Aab5rr"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,75 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "persons",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "age",
+						"type": "uint256"
+					},
+					{
+						"internalType": "bool",
+						"name": "isStudent",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/pr6.sol": "structure"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/pr6.sol": {
+			"keccak256": "0xe96810ff0df77a570b7f5dd5cd244a0ad09da96ce0d65d231e20dbd7cc60e5c7",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a664cf19db24eb1d7c055645218b1c33c79852a224f4ecc10e1c8d39d3c60df3",
+				"dweb:/ipfs/QmPcsxmfA394ipJPXo2g8AhsHBhz7bq342umENv9xQCHL7"
+			]
+		}
+	},
+	"version": 1
+}

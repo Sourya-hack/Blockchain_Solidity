@@ -1,0 +1,68 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "payable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "getBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/pr10.sol": "CheckBalance"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/pr10.sol": {
+			"keccak256": "0x21c6bfe1336b2634001762260d8e3a409a15947171655a621ab86b9c8a046af8",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://95a61c932d549ec97ad492f37176c592b4aabab927561116dee282d5cce8cb05",
+				"dweb:/ipfs/QmYew1kg7mzSBgWQCeR6g9zCHuLKNzyGFmuxVz9u7RcHSz"
+			]
+		}
+	},
+	"version": 1
+}

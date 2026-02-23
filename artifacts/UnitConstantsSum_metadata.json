@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getSum",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/new.sol": "UnitConstantsSum"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/new.sol": {
+			"keccak256": "0x72542509417577d226c0f55b3f6e6b6408afee0d5b9f5865364539bc81e9516f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1e5f14ae78655b574abf497b59c47cd733076bfd293760d9fd4fd189e5e4edc0",
+				"dweb:/ipfs/QmXkTQWhJTtnVdY11WtvDkQr5FUNsVuxpv7NSDGA1Wj1Hj"
+			]
+		}
+	},
+	"version": 1
+}

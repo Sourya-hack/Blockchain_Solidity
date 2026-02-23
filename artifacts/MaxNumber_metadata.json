@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "a",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "b",
+						"type": "uint256"
+					}
+				],
+				"name": "getMax",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/pr3.sol": "MaxNumber"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/pr3.sol": {
+			"keccak256": "0x2346a8df1762590409987f12d149f75526088bb6a67195c025b4db875e3ce7e2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a5f7dae34085afd79353d2e483ac51fcf8ec53cc3342aaba74e2294cf352e56b",
+				"dweb:/ipfs/QmeYqoLF3YrrdSjMbQY4x7W8xZua9Tb2SV3bKGAj2wb3h4"
+			]
+		}
+	},
+	"version": 1
+}
